@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-01T10:07:35.007Z"
+      "updatedAt": "2026-12-04T04:53:16.615Z"
     }
   },
   "locations": {
@@ -11009,6 +11009,7 @@
     "2026-12-01": {
       "autoBooking": true,
       "bookingSource": "calendar: Hotel: Westin Bali",
+      "bracketInferred": true,
       "brackets": {
         "evening": {
           "capturedAt": "2026-12-01 10:07:46 GMT",
@@ -11020,9 +11021,13 @@
           "place": "Bali International Convention Centre"
         }
       },
-      "city": "",
-      "country": "",
+      "captureSource": "single-bracket-reconcile",
+      "capturedAt": "2026-12-01 10:07:46 GMT",
+      "city": "Kuta Selatan",
+      "country": "Indonesia",
       "flights": "",
+      "lat": -8.7961024,
+      "lon": 115.2299202,
       "notes": "",
       "pings": [
         {
@@ -11041,11 +11046,83 @@
     "2026-12-02": {
       "autoBooking": true,
       "bookingSource": "calendar: Hotel: Westin Bali | calendar: Flight TG432: DPS - BKK, departs 16:10 | Hotel: Westin Bali",
-      "city": "Bangkok",
+      "city": "10600, Bangkok",
       "country": "Thailand",
       "flights": "TG432",
+      "manualOverride": true,
       "notes": "",
-      "place": "Westin Bali"
+      "place": "931/301 Baan Sathorn Chaophraya",
+      "worked": false
+    },
+    "2026-12-03": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "morning": {
+          "capturedAt": "2026-12-04 04:53:16 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7186086,
+          "lon": 100.5090194,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-04 04:53:16 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7186086,
+      "lateBackfill": true,
+      "lon": 100.5090194,
+      "notes": "Late backfill: GPS captured 2026-12-04 04:53:16 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT",
+      "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-04": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-04 04:53:16 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7186086,
+          "lon": 100.5090194,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-04 04:53:16 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7186086,
+      "lon": 100.5090194,
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT",
+      "pings": [
+        {
+          "capturedAt": "2026-12-04 04:53:16 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "lat": 13.7186086,
+          "localAt": "2026-12-04 11:53:16 Asia/Bangkok",
+          "lon": 100.5090194,
+          "place": "931/301 Baan Sathorn Chaophraya",
+          "reason": "foreground"
+        }
+      ],
+      "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-06": {
+      "autoBooking": true,
+      "bookingSource": "calendar: Catch-up",
+      "city": "",
+      "country": "",
+      "flights": "",
+      "notes": "",
+      "place": ""
     },
     "2026-12-16": {
       "autoBooking": true,
@@ -11109,7 +11186,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-03T06:43:24.359Z",
+    "lastBookingSync": "2026-12-05T06:58:20.885Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
