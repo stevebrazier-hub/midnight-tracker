@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-04T04:53:16.615Z"
+      "updatedAt": "2026-12-06T02:43:05.033Z"
     }
   },
   "locations": {
@@ -11000,11 +11000,13 @@
     "2026-11-30": {
       "autoBooking": true,
       "bookingSource": "calendar: Hotel: Westin Bali | calendar: Flight TG439: BKK - DPS, departs 12:35 | Hotel: Westin Bali",
-      "city": "Bangkok",
-      "country": "Thailand",
+      "city": "Nusa Dua",
+      "country": "Indonesia",
       "flights": "TG439",
+      "manualOverride": true,
       "notes": "",
-      "place": "Westin Bali"
+      "place": "Westin Bali",
+      "worked": false
     },
     "2026-12-01": {
       "autoBooking": true,
@@ -11041,7 +11043,9 @@
           "reason": "foreground"
         }
       ],
-      "place": "Westin Bali"
+      "place": "Westin Bali",
+      "workCountry": "Indonesia",
+      "worked": true
     },
     "2026-12-02": {
       "autoBooking": true,
@@ -11077,7 +11081,9 @@
       "lateBackfill": true,
       "lon": 100.5090194,
       "notes": "Late backfill: GPS captured 2026-12-04 04:53:16 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT",
-      "place": "931/301 Baan Sathorn Chaophraya"
+      "place": "931/301 Baan Sathorn Chaophraya",
+      "workCountry": "Thailand",
+      "worked": true
     },
     "2026-12-04": {
       "autoGps": true,
@@ -11100,7 +11106,7 @@
       "flights": "",
       "lat": 13.7186086,
       "lon": 100.5090194,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-04 04:53:16 GMT",
       "pings": [
         {
           "capturedAt": "2026-12-04 04:53:16 GMT",
@@ -11113,16 +11119,72 @@
           "reason": "foreground"
         }
       ],
+      "place": "931/301 Baan Sathorn Chaophraya",
+      "workCountry": "Thailand",
+      "worked": true
+    },
+    "2026-12-05": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "morning": {
+          "capturedAt": "2026-12-06 02:42:48 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7183373,
+          "lon": 100.5089133,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-06 02:42:48 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7183373,
+      "lateBackfill": true,
+      "lon": 100.5089133,
+      "notes": "Late backfill: GPS captured 2026-12-06 02:42:47 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-06 02:42:48 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-06 02:42:48 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-06 02:42:48 GMT",
       "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2026-12-06": {
       "autoBooking": true,
+      "autoGps": true,
       "bookingSource": "calendar: Catch-up",
-      "city": "",
-      "country": "",
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-06 02:42:48 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7183373,
+          "lon": 100.5089133,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-06 02:42:48 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
       "flights": "",
-      "notes": "",
-      "place": ""
+      "lat": 13.7183373,
+      "lon": 100.5089133,
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-06 02:42:48 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-06 02:42:48 GMT",
+      "pings": [
+        {
+          "capturedAt": "2026-12-06 02:42:48 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "lat": 13.7183373,
+          "localAt": "2026-12-06 09:42:48 Asia/Bangkok",
+          "lon": 100.5089133,
+          "place": "931/301 Baan Sathorn Chaophraya",
+          "reason": "foreground"
+        }
+      ],
+      "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2026-12-16": {
       "autoBooking": true,
@@ -11186,7 +11248,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-05T06:58:20.885Z",
+    "lastBookingSync": "2026-12-06T06:48:40.404Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
