@@ -11401,7 +11401,7 @@
       "flights": "",
       "lat": 13.7186075,
       "lon": 100.5091699,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-11 01:45:50 GMT",
       "pings": [
         {
           "capturedAt": "2026-12-11 01:45:50 GMT",
@@ -11437,7 +11437,7 @@
       "flights": "",
       "lat": 13.7114549,
       "lon": 100.5102322,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 11:27:37 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 11:27:37 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 12:16:15 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 12:16:15 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 11:27:37 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 11:27:37 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 12:16:15 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 12:16:15 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-12 15:09:30 GMT",
       "pingConsensus": true,
       "pings": [
         {
@@ -11469,6 +11469,42 @@
           "lon": 100.5102322,
           "place": "931/301 Baan Sathorn Chaophraya",
           "reason": "foreground"
+        }
+      ],
+      "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-13": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-13 10:35:44 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7187761,
+          "lon": 100.5089516,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-13 10:35:44 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7187761,
+      "lon": 100.5089516,
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-13 10:35:43 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-13 10:35:44 GMT",
+      "pings": [
+        {
+          "capturedAt": "2026-12-13 10:35:44 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "lat": 13.7187761,
+          "localAt": "2026-12-13 17:35:44 Asia/Bangkok",
+          "lon": 100.5089516,
+          "place": "931/301 Baan Sathorn Chaophraya",
+          "reason": "push-morning"
         }
       ],
       "place": "931/301 Baan Sathorn Chaophraya"
@@ -11535,7 +11571,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-12T05:33:51.907Z",
+    "lastBookingSync": "2026-12-13T12:42:54.864Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
