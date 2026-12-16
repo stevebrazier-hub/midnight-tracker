@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-14T00:47:26.253Z"
+      "updatedAt": "2026-12-16T10:19:10.332Z"
     }
   },
   "locations": {
@@ -11540,7 +11540,7 @@
       "flights": "",
       "lat": 13.7187105,
       "lon": 100.5091186,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 01:29:14 GMT",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 00:47:28 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 01:29:14 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 01:29:14 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-14 01:29:14 GMT",
       "pings": [
         {
           "capturedAt": "2026-12-14 00:47:28 GMT",
@@ -11565,14 +11565,68 @@
       ],
       "place": "931/301 Baan Sathorn Chaophraya"
     },
-    "2026-12-16": {
-      "autoBooking": true,
-      "bookingSource": "email: Fw: Claire Wince (CONFIRMED) Booking No: HE36SJ 16/12/2026 DMK ✈ HKT",
-      "city": "Bangkok",
+    "2026-12-15": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "morning": {
+          "capturedAt": "2026-12-16 00:22:06 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7186038,
+          "lon": 100.509078,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-16 00:22:06 GMT",
+      "city": "10600, Bangkok",
       "country": "Thailand",
       "flights": "",
-      "notes": "",
-      "place": ""
+      "lat": 13.7186038,
+      "lateBackfill": true,
+      "lon": 100.509078,
+      "notes": "Late backfill: GPS captured 2026-12-16 00:22:06 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT",
+      "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-16": {
+      "autoBooking": true,
+      "autoGps": true,
+      "bookingSource": "email: Fw: Claire Wince (CONFIRMED) Booking No: HE36SJ 16/12/2026 DMK ✈ HKT",
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-16 00:22:06 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7186038,
+          "lon": 100.509078,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-16 00:22:06 GMT",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7186038,
+      "lon": 100.509078,
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT",
+      "pings": [
+        {
+          "capturedAt": "2026-12-16 00:22:06 GMT",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "lat": 13.7186038,
+          "localAt": "2026-12-16 07:22:06 Asia/Bangkok",
+          "lon": 100.509078,
+          "place": "931/301 Baan Sathorn Chaophraya",
+          "reason": "foreground"
+        }
+      ],
+      "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2027-06-04": {
       "autoBooking": true,
@@ -11627,7 +11681,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-15T09:51:15.805Z",
+    "lastBookingSync": "2026-12-16T05:45:23.073Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
