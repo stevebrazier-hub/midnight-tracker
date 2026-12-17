@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-16T10:19:10.332Z"
+      "updatedAt": "2026-12-17T02:12:23.602Z"
     }
   },
   "locations": {
@@ -11587,7 +11587,7 @@
       "lat": 13.7186038,
       "lateBackfill": true,
       "lon": 100.509078,
-      "notes": "Late backfill: GPS captured 2026-12-16 00:22:06 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT",
+      "notes": "Late backfill: GPS captured 2026-12-16 00:22:06 GMT (midnight push missed) | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from morning bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT",
       "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2026-12-16": {
@@ -11604,16 +11604,26 @@
           "lat": 13.7186038,
           "lon": 100.509078,
           "place": "931/301 Baan Sathorn Chaophraya"
+        },
+        "morning": {
+          "capturedAt": "2026-12-17 02:12:25 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.8372072,
+          "lon": 98.4029893,
+          "place": "Wichit"
         }
       },
-      "captureSource": "single-bracket-inference",
+      "captureSource": "bracket-inference",
       "capturedAt": "2026-12-16 00:22:06 GMT",
       "city": "10600, Bangkok",
       "country": "Thailand",
       "flights": "",
       "lat": 13.7186038,
       "lon": 100.509078,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from GPS brackets: evening=10600, Bangkok 2026-12-16 00:22:06 GMT, morning=Wichit 2026-12-17 02:12:25 GMT+0",
+      "pingConsensus": true,
       "pings": [
         {
           "capturedAt": "2026-12-16 00:22:06 GMT",
@@ -11627,6 +11637,36 @@
         }
       ],
       "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-17": {
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-17 02:12:25 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.8372072,
+          "lon": 98.4029893,
+          "place": "Wichit"
+        }
+      },
+      "city": "",
+      "country": "",
+      "flights": "",
+      "notes": "",
+      "pings": [
+        {
+          "capturedAt": "2026-12-17 02:12:25 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "lat": 7.8372072,
+          "localAt": "2026-12-17 09:12:25 Asia/Bangkok",
+          "lon": 98.4029893,
+          "place": "Wichit",
+          "reason": "foreground"
+        }
+      ],
+      "place": ""
     },
     "2027-06-04": {
       "autoBooking": true,
@@ -11681,7 +11721,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-16T05:45:23.073Z",
+    "lastBookingSync": "2026-12-17T05:19:28.322Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
