@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-17T02:12:23.602Z"
+      "updatedAt": "2026-12-18T03:50:24.251Z"
     }
   },
   "locations": {
@@ -11622,7 +11622,7 @@
       "flights": "",
       "lat": 13.7186038,
       "lon": 100.509078,
-      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from GPS brackets: evening=10600, Bangkok 2026-12-16 00:22:06 GMT, morning=Wichit 2026-12-17 02:12:25 GMT+0",
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from evening bracket at known location: 10600, Bangkok 2026-12-16 00:22:06 GMT | Inferred from GPS brackets: evening=10600, Bangkok 2026-12-16 00:22:06 GMT, morning=Wichit 2026-12-17 02:12:25 GMT+0 | Inferred from GPS brackets: evening=10600, Bangkok 2026-12-16 00:22:06 GMT, morning=Wichit 2026-12-17 02:12:25 GMT+0 | Inferred from GPS brackets: evening=10600, Bangkok 2026-12-16 00:22:06 GMT, morning=Wichit 2026-12-17 02:12:25 GMT+0",
       "pingConsensus": true,
       "pings": [
         {
@@ -11639,6 +11639,7 @@
       "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2026-12-17": {
+      "bracketInferred": true,
       "brackets": {
         "evening": {
           "capturedAt": "2026-12-17 02:12:25 GMT+0",
@@ -11648,11 +11649,24 @@
           "lat": 7.8372072,
           "lon": 98.4029893,
           "place": "Wichit"
+        },
+        "morning": {
+          "capturedAt": "2026-12-18 03:50:27 GMT+0",
+          "city": "Kathu",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.9187106,
+          "lon": 98.3459798,
+          "place": "soi Kathu 6"
         }
       },
-      "city": "",
-      "country": "",
+      "captureSource": "single-bracket-reconcile",
+      "capturedAt": "2026-12-17 02:12:25 GMT+0",
+      "city": "Wichit",
+      "country": "Thailand",
       "flights": "",
+      "lat": 7.8372072,
+      "lon": 98.4029893,
       "notes": "",
       "pings": [
         {
@@ -11663,6 +11677,46 @@
           "localAt": "2026-12-17 09:12:25 Asia/Bangkok",
           "lon": 98.4029893,
           "place": "Wichit",
+          "reason": "foreground"
+        }
+      ],
+      "place": "Wichit"
+    },
+    "2026-12-18": {
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-18 05:13:15 GMT+0",
+          "city": "Kathu",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.9245794,
+          "lon": 98.3450107,
+          "place": "Wichit Songkhram Road"
+        }
+      },
+      "city": "",
+      "country": "",
+      "flights": "",
+      "notes": "",
+      "pings": [
+        {
+          "capturedAt": "2026-12-18 03:50:27 GMT+0",
+          "city": "Kathu",
+          "country": "Thailand",
+          "lat": 7.9187106,
+          "localAt": "2026-12-18 10:50:27 Asia/Bangkok",
+          "lon": 98.3459798,
+          "place": "soi Kathu 6",
+          "reason": "foreground"
+        },
+        {
+          "capturedAt": "2026-12-18 05:13:15 GMT+0",
+          "city": "Kathu",
+          "country": "Thailand",
+          "lat": 7.9245794,
+          "localAt": "2026-12-18 12:13:15 Asia/Bangkok",
+          "lon": 98.3450107,
+          "place": "Wichit Songkhram Road",
           "reason": "foreground"
         }
       ],
@@ -11721,7 +11775,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-17T05:19:28.322Z",
+    "lastBookingSync": "2026-12-18T04:45:56.057Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
