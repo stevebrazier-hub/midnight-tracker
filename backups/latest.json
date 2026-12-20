@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-18T03:50:24.251Z"
+      "updatedAt": "2026-12-20T03:24:54.340Z"
     }
   },
   "locations": {
@@ -11683,6 +11683,7 @@
       "place": "Wichit"
     },
     "2026-12-18": {
+      "bracketInferred": true,
       "brackets": {
         "evening": {
           "capturedAt": "2026-12-18 05:13:15 GMT+0",
@@ -11694,9 +11695,13 @@
           "place": "Wichit Songkhram Road"
         }
       },
-      "city": "",
-      "country": "",
+      "captureSource": "single-bracket-reconcile",
+      "capturedAt": "2026-12-18 05:13:15 GMT+0",
+      "city": "Kathu",
+      "country": "Thailand",
       "flights": "",
+      "lat": 7.9245794,
+      "lon": 98.3450107,
       "notes": "",
       "pings": [
         {
@@ -11720,7 +11725,67 @@
           "reason": "foreground"
         }
       ],
-      "place": ""
+      "place": "Wichit Songkhram Road"
+    },
+    "2026-12-19": {
+      "autoGps": true,
+      "brackets": {
+        "morning": {
+          "capturedAt": "2026-12-20 03:24:15 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.8371967,
+          "lon": 98.4030114,
+          "place": "Wichit"
+        }
+      },
+      "captureSource": "backfill",
+      "capturedAt": "2026-12-20 03:24:15 GMT+0",
+      "city": "Wichit",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 7.8371967,
+      "lateBackfill": true,
+      "lon": 98.4030114,
+      "notes": "Late backfill: GPS captured 2026-12-20 03:24:15 GMT+0 (midnight push missed)",
+      "place": "Wichit",
+      "unconfirmed": true
+    },
+    "2026-12-20": {
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-20 03:30:53 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 7.8372448,
+          "lon": 98.4030568,
+          "place": "Wichit"
+        }
+      },
+      "captureSource": "single-bracket-reconcile",
+      "capturedAt": "2026-12-20 03:24:15 GMT+0",
+      "city": "Wichit",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 7.8371967,
+      "lon": 98.4030114,
+      "notes": "",
+      "pings": [
+        {
+          "capturedAt": "2026-12-20 03:30:53 GMT+0",
+          "city": "Wichit",
+          "country": "Thailand",
+          "lat": 7.8372448,
+          "localAt": "2026-12-20 10:30:53 Asia/Bangkok",
+          "lon": 98.4030568,
+          "place": "Wichit",
+          "reason": "push-evening"
+        }
+      ],
+      "place": "Wichit"
     },
     "2027-06-04": {
       "autoBooking": true,
@@ -11775,7 +11840,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-19T04:38:04.086Z",
+    "lastBookingSync": "2026-12-20T04:26:32.658Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
