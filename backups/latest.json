@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-21T22:46:57.414Z"
+      "updatedAt": "2026-12-23T06:38:56.714Z"
     }
   },
   "locations": {
@@ -11834,6 +11834,57 @@
       ],
       "place": "Wichit"
     },
+    "2026-12-22": {
+      "brackets": {
+        "morning": {
+          "capturedAt": "2026-12-23 06:38:59 GMT+0",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.9179212,
+          "lon": 100.6011129,
+          "place": "Departures drop-off area"
+        }
+      },
+      "city": "Wichit",
+      "country": "Thailand",
+      "flights": "",
+      "lateBackfill": true,
+      "manualOverride": true,
+      "notes": "Late backfill: GPS captured 2026-12-23 06:13:03 GMT+0 (midnight push missed)",
+      "place": "Wichit",
+      "worked": false
+    },
+    "2026-12-23": {
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-23 06:38:59 GMT+0",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.9179212,
+          "lon": 100.6011129,
+          "place": "Departures drop-off area"
+        }
+      },
+      "city": "",
+      "country": "",
+      "flights": "",
+      "notes": "",
+      "pings": [
+        {
+          "capturedAt": "2026-12-23 06:38:59 GMT+0",
+          "city": "Bangkok",
+          "country": "Thailand",
+          "lat": 13.9179212,
+          "localAt": "2026-12-23 13:38:59 Asia/Bangkok",
+          "lon": 100.6011129,
+          "place": "Departures drop-off area",
+          "reason": "foreground"
+        }
+      ],
+      "place": ""
+    },
     "2027-06-04": {
       "autoBooking": true,
       "bookingSource": "email: Reservation Confirmation #82680619 for The Palace, a Luxury Collection Hotel, Madrid",
@@ -11887,7 +11938,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-22T00:15:16.231Z",
+    "lastBookingSync": "2026-12-23T05:30:37.210Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
