@@ -3,7 +3,7 @@
     "H6AomFfLUIVqf2DgZzzoMuDsWa22": {
       "email": "steveb@canapii.com",
       "token": "fy21RaOdzsPoSbDqy_2u_V:APA91bGU_zUbfUTN1VOP4RXtQL5Ptyd0oCL5odDvWvk4ZvtMdQFxIyQ4Pj1TzJjITj689XGu55_yP6IZoNCSY5IYO7nujGI-mwdrkDYsgxrlh37dvqNUIac",
-      "updatedAt": "2026-12-23T06:38:56.714Z"
+      "updatedAt": "2026-12-24T01:10:01.875Z"
     }
   },
   "locations": {
@@ -11856,6 +11856,8 @@
       "worked": false
     },
     "2026-12-23": {
+      "autoGps": true,
+      "bracketInferred": true,
       "brackets": {
         "evening": {
           "capturedAt": "2026-12-23 06:38:59 GMT+0",
@@ -11867,10 +11869,15 @@
           "place": "Departures drop-off area"
         }
       },
-      "city": "",
-      "country": "",
+      "captureSource": "backfill",
+      "capturedAt": "2026-12-24 01:10:04 GMT+0",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
       "flights": "",
-      "notes": "",
+      "lat": 13.7184377,
+      "lateBackfill": true,
+      "lon": 100.5090787,
+      "notes": "Late backfill: GPS captured 2026-12-24 01:10:04 GMT+0 (midnight push missed)",
       "pings": [
         {
           "capturedAt": "2026-12-23 06:38:59 GMT+0",
@@ -11883,7 +11890,43 @@
           "reason": "foreground"
         }
       ],
-      "place": ""
+      "place": "931/301 Baan Sathorn Chaophraya"
+    },
+    "2026-12-24": {
+      "autoGps": true,
+      "bracketInferred": true,
+      "brackets": {
+        "evening": {
+          "capturedAt": "2026-12-24 01:10:03 GMT+0",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "fromPingLog": true,
+          "lat": 13.7184377,
+          "lon": 100.5090787,
+          "place": "931/301 Baan Sathorn Chaophraya"
+        }
+      },
+      "captureSource": "single-bracket-inference",
+      "capturedAt": "2026-12-24 01:10:03 GMT+0",
+      "city": "10600, Bangkok",
+      "country": "Thailand",
+      "flights": "",
+      "lat": 13.7184377,
+      "lon": 100.5090787,
+      "notes": "Inferred from evening bracket at known location: 10600, Bangkok 2026-12-24 01:10:03 GMT+0",
+      "pings": [
+        {
+          "capturedAt": "2026-12-24 01:10:03 GMT+0",
+          "city": "10600, Bangkok",
+          "country": "Thailand",
+          "lat": 13.7184377,
+          "localAt": "2026-12-24 08:10:03 Asia/Bangkok",
+          "lon": 100.5090787,
+          "place": "931/301 Baan Sathorn Chaophraya",
+          "reason": "foreground"
+        }
+      ],
+      "place": "931/301 Baan Sathorn Chaophraya"
     },
     "2027-06-04": {
       "autoBooking": true,
@@ -11938,7 +11981,7 @@
   ],
   "settings": {
     "lastBackfill": "2026-02-21T08:03:53.452Z",
-    "lastBookingSync": "2026-12-23T05:30:37.210Z",
+    "lastBookingSync": "2026-12-24T05:35:03.417Z",
     "vapidKey": "BKdCVtIX4M0muS1Z2niZCgZN2ofPyX0sATBNkf7LU0KI3WHCL2MyOEbUP_ZlBEWdHDY3bOhvU8Mdjc4SOXjSw18"
   }
 }
